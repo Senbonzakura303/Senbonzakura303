@@ -27,11 +27,3 @@ Mahasiswa D4 Teknik Informatika di **Politeknik Elektronika Negeri Surabaya (PEN
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285730455261)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/senbonzakura_ily)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:septianramadhana9@gmail.com)
-
----
-
-#### GitHub Stats
-<p>
-  <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api?username=Senbonzakura303&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Septian's GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=Senbonzakura303&theme=tokyonight&hide_border=true" alt="Septian's GitHub Streak" />
-</p>
